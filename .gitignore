@@ -1,0 +1,10 @@
+node_modules/
+dist/
+src-tauri/target/
+*.tsbuildinfo
+*.log
+
+# Local reports and temporary files
+Snowolf功能报告.md
+.DS_Store
+Thumbs.db
